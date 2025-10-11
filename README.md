@@ -41,3 +41,16 @@
 |[Queue](https://en.wikipedia.org/wiki/Queue_(abstract_data_type))|[source](#)|
 |[Priority queue](https://en.wikipedia.org/wiki/Priority_queue)|[source](#)|
 |[Double-ended queue](https://en.wikipedia.org/wiki/Double-ended_queue)|[source](#)|
+
+
+##
+
+### Contributing
+
+[Contributions of any kind welcome, just follow the guidelines](contributing.md)!
+
+### Contributors
+
+[Thanks goes to these contributors](https://github.com/cybersecurity-dev/data-structures-in-c/graphs/contributors)!
+
+[🔼 Back to top](#data-structures-in-c)
