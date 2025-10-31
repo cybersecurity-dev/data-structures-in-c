@@ -1,4 +1,5 @@
 # [Data Structures](https://en.wikipedia.org/wiki/Data_structure) in [C](https://en.wikipedia.org/wiki/C_(programming_language))
+[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)]()
 [![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/datastructures/) 
 
 <p align="center">
