@@ -1,4 +1,13 @@
+<div align="center">
+    <p align="center">
+        <a href="https://github.com/cybersecurity-dev/awesome-c-programming-language">
+          <img width="8%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/C_logo.svg" />
+        </a>
+    </p>
+
 # [Data Structures](https://en.wikipedia.org/wiki/Data_structure) in [C](https://en.wikipedia.org/wiki/C_(programming_language))
+</div>
+
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)]()
 [![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/datastructures/) 
 
@@ -11,9 +20,13 @@
     <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
 </p>
 
+## 📖 Contents
+- [Data Structures](#data-structures)
+- [My Awesome Lists](#my-awesome-lists)
+- [Contributing](#contributing)
+- [Contributors](#contributors)
 
-
-## Data structures
+## Data Structures
 * [List](https://en.wikipedia.org/wiki/List_(abstract_data_type))
 * [Set](https://en.wikipedia.org/wiki/Set_(abstract_data_type))
 * [Multiset](https://en.wikipedia.org/wiki/Multiset)
@@ -45,6 +58,9 @@
 
 
 ##
+
+### My Awesome Lists
+You can access the my awesome lists [here](https://cyberthreatdefence.com/my_awesome_lists)
 
 ### Contributing
 
