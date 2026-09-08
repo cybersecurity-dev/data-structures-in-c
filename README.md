@@ -82,6 +82,42 @@ mindmap
 * [Double-ended queue](https://wikipedia.org/wiki/Double-ended_queue)
 * [Double-ended priority queue](https://wikipedia.org/wiki/Double-ended_priority_queue)
 
+```mermaid
+flowchart TD
+
+A[Requirements]
+
+A --> B[Fast Search]
+A --> C[Fast Insert/Delete]
+A --> D[Ordered Data]
+A --> E[Priority Access]
+A --> F[Hierarchical Data]
+A --> G[Graph Relations]
+
+B --> B1["Hash Table O(1)"]
+B --> B2["BST O(log n)"]
+
+C --> C1["Linked List O(1)"]
+C --> C2["BST O(log n)"]
+
+D --> D1[BST]
+D --> D2[B-Tree]
+
+E --> E1[Heap]
+
+F --> F1[Tree]
+
+G --> G1[Graph]
+
+style A fill:#2c3e50,color:#fff
+style B fill:#3498db,color:#fff
+style C fill:#1abc9c,color:#fff
+style D fill:#f1c40f,color:#000
+style E fill:#e67e22,color:#fff
+style F fill:#2ecc71,color:#fff
+style G fill:#e74c3c,color:#fff
+```
+
 ---
 
 | Data Structure | C Implementation |
@@ -99,6 +135,18 @@ mindmap
 |[Double-ended queue](https://wikipedia.org/wiki/Double-ended_queue)|[source](#)|
 
 
+```text
+Need random access?            → Array
+Need many inserts/deletes?     → Linked List
+Need O(1) lookup?              → Hash Table
+Need sorted data?              → AVL / Red-Black Tree
+Need min/max repeatedly?       → Heap
+Need prefix matching?          → Trie
+Need hierarchical data?        → Tree
+Need relationships/network?    → Graph
+Need range sum/min/max query?  → Segment Tree / Fenwick Tree
+Need disk/database indexing?   → B-Tree / B+Tree
+```
 ##
 
 ### My Awesome Lists
